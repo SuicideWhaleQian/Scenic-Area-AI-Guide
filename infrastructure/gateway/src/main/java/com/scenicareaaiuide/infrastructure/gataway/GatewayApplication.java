@@ -15,6 +15,6 @@ public class GatewayApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(GatewayApplication.class,args);
-        System.out.println("网关服务启动成功！(gateway)");
+//        System.out.println("网关服务启动成功！");
     }
 }

@@ -8,9 +8,9 @@
         <module>infrastructure</module>
         <module>common</module>
     </modules>
-    <!-- scenicareaaiuide -->
-    <groupId>com.scenicareaaiuide</groupId>
-    <artifactId>scenicareaaiuide-services-module</artifactId>
+    <!-- scenicareaaiguide -->
+    <groupId>com.scenicareaaiguide</groupId>
+    <artifactId>scenicareaaiguide-services-module</artifactId>
     <version>1.0-SNAPSHOT</version>
     <name>services-module</name>
     <description>this is parent project, need not start the application from the project because it only responsible manage dependencies and some common model for example public resulted for return and public class for example User class let global microservices use thereby not need create repeat user class form every microservices...</description>
@@ -26,6 +26,13 @@
     <!-- unified dependencies -->
     <dependencyManagement>
         <dependencies>
+            <!-- common模块 -->
+            <dependency>
+                <groupId>com.scenicareaaiguide</groupId>
+                <artifactId>common</artifactId>
+                <version>1.0-SNAPSHOT</version>
+            </dependency>
+
             <!-- spring-cloud version -->
             <dependency>
                 <groupId>org.springframework.cloud</groupId>
@@ -50,7 +57,7 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.builder.sourceEncoding>UTF-8</project.builder.sourceEncoding>
-        <spring.boot.version>4.0.0</spring.boot.version>
+        <spring.boot.version>3.2.0</spring.boot.version>
         <spring-cloud-version>2025.1.0</spring-cloud-version>
         <spring-cloud-alibaba.version>2025.1.0.0</spring-cloud-alibaba.version>
     </properties>
